@@ -1,0 +1,18 @@
+{
+    "version": 2,
+    "builds": [
+        {
+            "src": "index.js",
+            "use": "@vercel/node"
+        }
+    ],
+    "routes": [
+        {
+            "src": "/(.*)",
+            "dest": "index.js"
+        }
+    ],
+    "env": {
+        "MONGODB_URI": "mongodb+srv://TeenX:9gQu6Qrvjl5sFKhV@cluster0.1xhb2as.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+    }
+}
